@@ -1,0 +1,71 @@
+Latihan class dan objek
+
+Ekstrak ZIP, lalu buka folder LatihanMinggu11 melalui File > Open Folder di VS Code.
+Buka salah satu file Java dan klik Run di atas main(). Setiap file dapat dijalankan sendiri.
+Untuk mencoba data lain, ubah nilai pada bagian main() dan jalankan kembali.
+
+Urutan soal
+1. Buku.java
+2. Lingkaran.java
+3. PersegiPanjang.java
+4. Mahasiswa.java
+5. Produk.java
+6. Kendaraan.java
+7. Pelanggan.java
+
+Pada soal 4, nilai 5.2 dan -1 sengaja dicoba untuk menguji setIpk().
+Pada soal 5, permintaan 20 roti ditolak karena stok awal hanya 15.
+Kedua contoh ini menunjukkan bahwa data sebelumnya tetap tersimpan.
+
+Contoh hasil di terminal
+
+1. Buku
+Judul   : Laskar Pelangi
+Penulis : Andrea Hirata
+Harga   : Rp85000
+
+2. Lingkaran
+Jari-jari = 7.0 cm
+Luas      = 153.94 cm^2
+Keliling  = 43.98 cm
+
+3. Persegi Panjang
+Ukuran   = 8 x 5
+Luas     = 40
+Keliling = 26
+Persegi? false
+
+Ukuran   = 6 x 6
+Luas     = 36
+Keliling = 24
+Persegi? true
+
+4. Mahasiswa
+IPK Adji = 3.75
+IPK tidak valid: 5.2
+IPK tidak valid: -1.0
+IPK Adji = 3.75
+IPK Adji = 3.9
+
+5. Produk
+Stok awal
+Susu = 20 buah
+Roti = 15 buah
+Teh = 30 buah
+Kurangi 5 Susu  berhasil? true
+Kurangi 20 Roti berhasil? false
+Kurangi 10 Teh  berhasil? true
+Stok akhir
+Susu = 15 buah
+Roti = 15 buah
+Teh = 20 buah
+
+6. Kendaraan
+Toyota Avanza (produksi 2020)
+Umur pada tahun 2026 = 6 tahun
+
+7. Pelanggan
+Nama pelanggan: Ayu
+Nama pelanggan: Bima
+Nama pelanggan: Cici
+Jumlah pelanggan = 3
